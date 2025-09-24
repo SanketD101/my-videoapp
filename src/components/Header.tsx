@@ -6,6 +6,8 @@ import { CiUser } from "react-icons/ci";
 import { CiBellOn } from "react-icons/ci";
 
 const Header = () => {
+  console.log("");
+
   return (
     <div className="h-16 p-5 bg-amber-200 flex items-center shadow-2xl">
       <ul className="w-[100%] flex justify-between">
